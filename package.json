@@ -9,7 +9,6 @@
     "preview": "vite preview --port 5175"
   },
   "dependencies": {
-    "@orbclash/shared": "*",
     "lucide-react": "^0.475.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"

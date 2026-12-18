@@ -11,7 +11,11 @@
     "moduleDetection": "force",
     "noEmit": true,
     "jsx": "react-jsx",
-    "strict": true
+    "strict": true,
+    "baseUrl": ".",
+    "paths": {
+      "@orbclash/shared": ["../shared/src/index.ts", "./vendor/shared/src/index.ts"]
+    }
   },
   "include": ["src"]
 }
