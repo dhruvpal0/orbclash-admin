@@ -1,6 +1,7 @@
 import type { AppConfig, BotProfile, DailyPuzzle, RoomSnapshot, ShopItem } from '@orbclash/shared';
 
-export const API_URL = import.meta.env.VITE_API_URL ?? 'http://localhost:4000';
+export const PRODUCTION_API_URL = 'https://orbclash-backend.onrender.com';
+export const API_URL = import.meta.env.VITE_API_URL ?? PRODUCTION_API_URL;
 
 export interface AdminUserRecord {
   id: string;
